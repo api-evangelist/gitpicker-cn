@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GitPicker is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://gitpicker.cn/
+GitPicker provides a Chinese-language platform for searching, aggregating, and bulk downloading GitHub repositories. Users can query multiple repositories, select them, and generate zip archives for offline use without needing VPN or direct git cloning. The service displays repository statistics, language breakdowns, and supports batch operations, aiming to simplify large‑scale code acquisition for developers and researchers. It also offers integration with AI assistants and tracks usage metrics such as total data transferred and search counts.
+
+**Areas:** Company
+
+## GitPicker on APIs.io
+
+Everything profiled for GitPicker is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gitpicker-cn/](https://apis.io/providers/gitpicker-cn/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [GitPicker MCP](https://apis.io/apis/gitpicker-cn/gitpicker-mcp/) — GitPicker MCP provides AI client access to GitHub search, code reading, and bulk download services via a streamable HTTP JSON-RPC endpoint.
+- [GitPicker API](https://apis.io/apis/gitpicker-cn/gitpicker-cn-api/) — GitPicker API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetV1MacFcfc48Cc3E5DResponse](https://apis.io/schemas/gitpicker-cn/gitpicker-cn-get-v1-mac-fcfc48-cc3-e5-dresponse/)
+- [GetV1OuiFcfc48Response](https://apis.io/schemas/gitpicker-cn/gitpicker-cn-get-v1-oui-fcfc48-response/)
+- [GetWithdrawalsResponse](https://apis.io/schemas/gitpicker-cn/gitpicker-cn-get-withdrawals-response/)
+- [PostAuthRequest](https://apis.io/schemas/gitpicker-cn/gitpicker-cn-post-auth-request/)
+- [PostConnectorsRequest](https://apis.io/schemas/gitpicker-cn/gitpicker-cn-post-connectors-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gitpicker Cn Context](https://apis.io/jsonld/gitpicker-cn/gitpicker-cn-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GitPicker API Rules](https://apis.io/rules/gitpicker-cn/gitpicker-cn-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GitPicker Domain Security](https://apis.io/security/gitpicker-cn/gitpicker-cn-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://gitpicker.cn/)
+- [Documentation](https://gitpicker.cn/docs/mcp)
+- [Getting started](https://gitpicker.cn/repo/mel-edo/awesome-setup)
+- [Sign up](https://gitpicker.cn/register)
+- [Changelog](https://gitpicker.cn/changelog)
+- [Privacy policy](https://gitpicker.cn/privacy)
+
+## API Evangelist rating
+
+**Kin Score 41.1** — developing · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.0 |
+| Contract quality | 57.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 19.1 |
+
+**Agent readiness 22.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 9.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gitpicker-cn/](https://apis.io/providers/gitpicker-cn/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GitPicker: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gitpicker-cn/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
